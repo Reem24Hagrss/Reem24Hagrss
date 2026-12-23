@@ -485,9 +485,6 @@ section[id] {
     transform-origin: 200px 150px;
     animation: art-spin 40s linear infinite;
 }
-.art.hero .art-skill {
-    filter: drop-shadow(0 0 3px rgba(124, 108, 240, 0.45));
-}
 .art.hero .art-dot {
     transform-box: fill-box;
     transform-origin: center;

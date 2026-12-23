@@ -13,10 +13,16 @@ function orbitPoint(fraction) {
   return `translate(${(200 + 150 * Math.cos(t)).toFixed(1)} ${(150 + 52 * Math.sin(t)).toFixed(1)})`;
 }
 
+// The logo inside one bubble, scaled to fill it.
+function SkillMark({ skill }) {
+  const { path, color, transform } = skillIcon(skill);
+  return <path d={path} transform={transform} fill={color} stroke="none" />;
+}
+
 // `skills` (a list of keys from skillIcons.js) turns the illustration into an
 // atom: three orbits, with the skill logos circling the brain as bubbles.
 export default function Art({ variant = 'hero', skills = [] }) {
-  const known = skills.filter(skillIcon);
+  const known = skills.filter((skill) => skillIcon(skill));
   const animated = known.length > 0;
   const reducedMotion =
     animated && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -75,13 +81,10 @@ export default function Art({ variant = 'hero', skills = [] }) {
                       )}
                       {/* Undo the orbit's tilt so the logo stays upright. */}
                       <g transform={`rotate(${-angle})`}>
-                        <circle r="17" fill="#f6f4ff" />
-                        <path
-                          d={skillIcon(skill).path}
-                          transform="translate(-10 -10) scale(.8333)"
-                          fill={skillIcon(skill).color}
-                          stroke="none"
-                        />
+                        {/* Soft halo drawn as a ring: a CSS filter would blur the logo. */}
+                        <circle r="19" stroke="#7c6cf0" strokeWidth="3" opacity=".25" />
+                        <circle r="17" fill="#ffffff" />
+                        <SkillMark skill={skill} />
                       </g>
                     </g>
                   );
