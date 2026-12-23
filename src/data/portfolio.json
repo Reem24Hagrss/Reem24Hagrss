@@ -1,0 +1,371 @@
+{
+  "profile": {
+    "name": "Reem Hagrss",
+    "initials": "RH",
+    "title": "Senior Full-Stack Software Engineer",
+    "email": "reem24hagrss@gmail.com",
+    "linkedin": "https://linkedin.com/in/reem-hagrss-3a495b172",
+    "whatsapp": "https://wa.me/201090785911",
+    "mobile": "+20 109 078 5911"
+  },
+  "nav": [
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "skills",
+      "label": "Skills"
+    },
+    {
+      "id": "experience",
+      "label": "Experience"
+    },
+    {
+      "id": "projects",
+      "label": "Projects"
+    },
+    {
+      "id": "education",
+      "label": "Education"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "hero": {
+    "status": "Open to opportunities",
+    "intro": "I build scalable web applications and business solutions — ERP, POS and e-commerce platforms, RESTful APIs, and AI/LLM and payment gateway integrations.",
+    "primaryAction": {
+      "label": "Explore projects",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Get in touch",
+      "href": "#contact"
+    }
+  },
+  "stats": [
+    {
+      "value": "5+",
+      "label": "Years of experience"
+    },
+    {
+      "value": "3",
+      "label": "Countries collaborated with"
+    },
+    {
+      "value": "Full-Stack",
+      "label": "Engineering focus"
+    }
+  ],
+  "about": {
+    "eyebrow": "01 / Profile",
+    "heading": "About me",
+    "paragraphs": [
+      "I'm a full-stack software engineer with 5+ years of experience building scalable web applications and business solutions. I have strong expertise in PHP, Laravel, React.js, Vue.js, Python and Django, with proven experience in database design, RESTful API development and modern frontend architecture.",
+      "I've developed ERP, POS and e-commerce platforms, integrating AI/LLM APIs and payment gateways, and I leverage AI-assisted development workflows to accelerate delivery while maintaining clean architecture and scalability.",
+      "I've collaborated with international remote teams across Egypt, Saudi Arabia and the USA."
+    ]
+  },
+  "skills": {
+    "eyebrow": "02 / Expertise",
+    "heading": "Technical skills",
+    "items": [
+      {
+        "number": "01",
+        "title": "Backend development",
+        "description": [
+          "PHP",
+          "Laravel",
+          "CodeIgniter",
+          "Python",
+          "Django"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Frontend development",
+        "description": [
+          "JavaScript (ES6+)",
+          "React.js",
+          "Vue.js",
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "jQuery"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Databases",
+        "description": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "SQL"
+        ]
+      },
+      {
+        "number": "04",
+        "title": "APIs & integrations",
+        "description": [
+          "RESTful APIs",
+          "Webhooks",
+          "AI/LLM APIs (OpenRouter, fal.ai)",
+          "Payment gateway integrations",
+          "JWT authentication",
+          "Google Maps API"
+        ]
+      },
+      {
+        "number": "05",
+        "title": "Architecture & security",
+        "description": [
+          "Database design",
+          "Multi-tenant architecture",
+          "Role-based access control (RBAC)"
+        ]
+      },
+      {
+        "number": "06",
+        "title": "Tools & DevOps",
+        "description": [
+          "Git",
+          "Docker",
+          "Linux server administration",
+          "Jira",
+          "Trello",
+          "AI coding (Codex, Copilot)"
+        ]
+      },
+      {
+        "number": "07",
+        "title": "CMS & e-commerce",
+        "description": [
+          "WordPress",
+          "Custom WordPress themes and plugins",
+          "WooCommerce"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "03 / Career",
+    "heading": "Experience",
+    "items": [
+      {
+        "date": "May 2024 – Present",
+        "role": "Independent Full-Stack Developer",
+        "company": "Freelance",
+        "stack": [
+          "Laravel",
+          "React.js",
+          "RESTful APIs",
+          "Payment gateway integrations",
+          "AI Coding (Codex, Copilot)",
+          "Role-based access control (RBAC)"
+        ],
+        "highlights": [
+          "Developed an online booking platform for a beauty center, integrating payment gateways to automate appointment scheduling.",
+          "Developed a custom ERP system for a pharmaceutical distribution company, automating invoicing and accounting workflows."
+        ]
+      },
+      {
+        "date": "Feb 2025 – Present",
+        "role": "Full-Stack Developer",
+        "company": "Osarh",
+        "stack": [
+          "Laravel",
+          "RESTful APIs",
+          "Payment gateway integrations",
+          "AI Coding (Codex, Copilot, Claude)",
+          "AI/LLM APIs (OpenRouter)",
+          "Multi-tenant architecture",
+          "SAAS",
+          "Role-based access control (RBAC)"
+        ],
+        "highlights": [
+          "Integrated an AI-powered assistant using the OpenRouter API into a multi-tenant e-learning platform to support all tenants.",
+          "Enhanced core features for a multi-tenant e-learning platform, improving user experience, system stability and maintainability.",
+          "Contributed to the implementation of the company's new branding across its products and services."
+        ]
+      },
+      {
+        "date": "Jun – Aug 2026",
+        "role": "Full-Stack Developer",
+        "company": "Corevex Ventures",
+        "stack": [
+          "Laravel",
+          "RESTful APIs",
+          "AI Coding (Codex, Copilot)",
+          "WordPress",
+          "SAAS",
+          "Role-based access control (RBAC)"
+        ],
+        "highlights": [
+          "Enhanced SaaS-based e-commerce and POS platforms using Laravel, implementing custom features and business-specific modifications to meet operational requirements.",
+          "Customized WordPress websites to support the company's branding and improve the presentation of its products and services."
+        ]
+      },
+      {
+        "date": "Oct 2024 – Nov 2025",
+        "role": "Backend Developer",
+        "company": "Bites.com",
+        "stack": [
+          "Laravel",
+          "RESTful APIs",
+          "AI Coding (Codex, Copilot)",
+          "AI/LLM APIs (fal.ai)",
+          "Payment gateway integrations",
+          "SAAS platforms",
+          "Role-based access control (RBAC)"
+        ],
+        "highlights": [
+          "Integrated the fal.ai API into a SaaS platform, enabling users to generate AI-powered images, videos and audio.",
+          "Integrated the EntityMachine API to automate U.S. business entity registration and formation workflows.",
+          "Developed RESTful APIs enabling integration between multiple backend platforms while maintaining shared user authentication."
+        ]
+      },
+      {
+        "date": "May 2024 – Mar 2025",
+        "role": "Full-Stack Developer",
+        "company": "ProFound",
+        "stack": [
+          "Laravel",
+          "CodeIgniter",
+          "WordPress",
+          "SAAS platforms",
+          "Role-based access control (RBAC)",
+          "Payment gateway integrations",
+          "RESTful APIs"
+        ],
+        "highlights": [
+          "Enhanced e-commerce, POS and ERP systems using Laravel and MySQL to support inventory and sales operations.",
+          "Designed and developed four WordPress websites tailored to client requirements and business needs.",
+          "Developed a Laravel-based platform for a non-profit organization to calculate case-specific amounts according to its policies.",
+          "Maintained a CodeIgniter-based healthcare platform supporting doctor appointment scheduling and patient profile management."
+        ]
+      },
+      {
+        "date": "Jan 2022 – Apr 2024",
+        "role": "Full-Stack Developer",
+        "company": "BMS",
+        "stack": [
+          "Laravel",
+          "WordPress",
+          "Google Maps API",
+          "Custom WordPress Themes and Plugins",
+          "RESTful APIs"
+        ],
+        "highlights": [
+          "Integrated Google Maps API with Laravel to provide geolocation and route-mapping capabilities for GIS data collection projects.",
+          "Enhanced an inventory and POS management system using Laravel and Vue.js to support billing and stock tracking.",
+          "Developed and customized a Laravel-based sports club system to manage membership subscriptions and approval workflows.",
+          "Designed and developed eight WordPress websites tailored to client requirements and business needs."
+        ]
+      },
+      {
+        "date": "Jan 2021 – Jan 2022",
+        "role": "Full-Stack Developer",
+        "company": "TechTime",
+        "stack": [
+          "Python",
+          "Django",
+          "RESTful APIs"
+        ],
+        "highlights": [
+          "Developed RESTful APIs for an online booking application."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "04 / Selected work",
+    "heading": "Engineering case studies",
+    "intro": "Selected projects described without confidential client materials.",
+    "caseLabel": "View case study",
+    "caseSections": [
+      {
+        "key": "challenge",
+        "label": "Challenge"
+      },
+      {
+        "key": "work",
+        "label": "Contribution"
+      },
+      {
+        "key": "outcome",
+        "label": "Outcome"
+      }
+    ],
+    "items": [
+      {
+        "title": "AI-powered learning platform",
+        "type": "E-Learning / Multi-tenant",
+        "color": "violet",
+        "tags": [
+          "Laravel",
+          "OpenRouter API",
+          "Multi-tenancy"
+        ],
+        "description": "An AI-powered assistant integrated into a multi-tenant e-learning platform to support all tenants.",
+        "challenge": "Support users across a shared learning platform while serving every tenant.",
+        "work": "Integrated an AI-powered assistant using the OpenRouter API and enhanced core platform features.",
+        "outcome": "Improved user experience, system stability and maintainability."
+      },
+      {
+        "title": "Distribution ERP system",
+        "type": "Enterprise / ERP",
+        "color": "cyan",
+        "tags": [
+          "Laravel",
+          "ERP",
+          "Accounting"
+        ],
+        "description": "A custom ERP for a pharmaceutical distribution company, focused on invoicing and accounting workflows.",
+        "challenge": "Reduce manual work in invoicing and accounting processes.",
+        "work": "Developed a custom ERP system for a pharmaceutical distribution company.",
+        "outcome": "Automated invoicing and accounting workflows."
+      },
+      {
+        "title": "Beauty center booking platform",
+        "type": "E-commerce / Booking",
+        "color": "rose",
+        "tags": [
+          "Laravel",
+          "React.js",
+          "Payments"
+        ],
+        "description": "An online booking platform for a beauty center with payment gateway integration.",
+        "challenge": "Bring appointment booking and payment online.",
+        "work": "Developed the booking platform and integrated payment gateways.",
+        "outcome": "Automated appointment scheduling."
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "05 / Education",
+    "heading": "Education",
+    "items": [
+      {
+        "date": "Oct 2015 – Jul 2019",
+        "degree": "Bachelor of Science in Computer Science",
+        "school": "Faculty of Science, Alexandria University",
+        "description": "Graduation project: “Let’s Go Work” — a job search and recruitment platform built with Java EE, MySQL 8.0, Apache Tomcat and Bootstrap. Grade: Excellent."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "06 / Contact",
+    "heading": "Let's work together.",
+    "text": "Open to full-stack and backend engineering opportunities, including international remote roles.",
+    "emailLabel": "Email me",
+    "linkedinLabel": "LinkedIn",
+    "whatsappLabel": "WhatsApp"
+  },
+  "footer": {
+    "backToTop": "Back to top ↑"
+  }
+}
