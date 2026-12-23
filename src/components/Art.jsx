@@ -1,13 +1,25 @@
 // Decorative illustration. `variant` must be unique per instance on the page,
 // because it namespaces the SVG gradient/pattern ids. The `art-*` classes are
 // styling hooks for the animated version (see style.css).
-// The orbit ellipse (rx 150, ry 52, centred on 200,150) as a path, so an
-// electron can travel along it.
+import { skillIcon } from './skillIcons.js';
+
+// The orbit ellipse (rx 150, ry 52, centred on 200,150) as a path, so a
+// bubble can travel along it.
 const ORBIT_PATH = 'M350 150a150 52 0 1 1-300 0a150 52 0 1 1 300 0';
 
-// `animated` turns the illustration into an atom: three orbits, each with an
-// electron circling the brain.
-export default function Art({ variant = 'hero', animated = false }) {
+// A fixed spot on the orbit (fraction 0–1 of a lap), for when motion is off.
+function orbitPoint(fraction) {
+  const t = fraction * 2 * Math.PI;
+  return `translate(${(200 + 150 * Math.cos(t)).toFixed(1)} ${(150 + 52 * Math.sin(t)).toFixed(1)})`;
+}
+
+// `skills` (a list of keys from skillIcons.js) turns the illustration into an
+// atom: three orbits, with the skill logos circling the brain as bubbles.
+export default function Art({ variant = 'hero', skills = [] }) {
+  const known = skills.filter(skillIcon);
+  const animated = known.length > 0;
+  const reducedMotion =
+    animated && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const orbits = animated ? [-60, 0, 60] : [-27, 27];
   const grad = `grad-${variant}`;
   const grid = `grid-${variant}`;
@@ -37,20 +49,46 @@ export default function Art({ variant = 'hero', animated = false }) {
             opacity=".7"
           />
         ))}
-        {/* Electrons are drawn first so they pass behind the brain. */}
+        {/* Skill bubbles are drawn first so they pass behind the brain. */}
         {animated &&
-          orbits.map((angle, i) => (
-            <g key={angle} transform={`rotate(${angle} 200 150)`} stroke="none">
-              <circle className="art-electron" r="6" fill={i % 2 ? '#b39aff' : '#58d8ed'}>
-                <animateMotion
-                  path={ORBIT_PATH}
-                  dur={`${3.2 + i * 0.9}s`}
-                  begin={`-${i * 1.3}s`}
-                  repeatCount="indefinite"
-                />
-              </circle>
-            </g>
-          ))}
+          orbits.map((angle, i) => {
+            // Deal the skills out across the orbits, evenly spaced along each one.
+            const onOrbit = known.filter((_, s) => s % orbits.length === i);
+            const dur = 10 + i * 2.5;
+            return (
+              <g key={angle} transform={`rotate(${angle} 200 150)`} strokeWidth="2">
+                {onOrbit.map((skill, j) => {
+                  const fraction = j / onOrbit.length + i * 0.13;
+                  return (
+                    <g
+                      key={skill}
+                      className="art-skill"
+                      transform={reducedMotion ? orbitPoint(fraction) : undefined}
+                    >
+                      {!reducedMotion && (
+                        <animateMotion
+                          path={ORBIT_PATH}
+                          dur={`${dur}s`}
+                          begin={`-${(fraction * dur).toFixed(2)}s`}
+                          repeatCount="indefinite"
+                        />
+                      )}
+                      {/* Undo the orbit's tilt so the logo stays upright. */}
+                      <g transform={`rotate(${-angle})`}>
+                        <circle r="17" fill="#f6f4ff" />
+                        <path
+                          d={skillIcon(skill).path}
+                          transform="translate(-10 -10) scale(.8333)"
+                          fill={skillIcon(skill).color}
+                          stroke="none"
+                        />
+                      </g>
+                    </g>
+                  );
+                })}
+              </g>
+            );
+          })}
         {/* Brain: organic folds on the left half, circuit traces on the right. */}
         <g className="art-brain" strokeWidth="2.5">
           {/* Filled silhouettes of the two hemispheres */}

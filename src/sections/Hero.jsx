@@ -2,7 +2,7 @@ import Art from '../components/Art.jsx';
 import Icon from '../components/Icon.jsx';
 
 export default function Hero({ profile, hero }) {
-  const { status, intro, primaryAction, secondaryAction } = hero;
+  const { status, intro, primaryAction, secondaryAction, skillIcons } = hero;
 
   return (
     <section id="home" className="hero wrap">
@@ -26,7 +26,7 @@ export default function Hero({ profile, hero }) {
         </div>
       </div>
       <div className="hero-art">
-        <Art animated />
+        <Art skills={skillIcons} />
       </div>
     </section>
   );

@@ -173,11 +173,11 @@ h1 {
     background: #9279f4;
 }
 .hero-art {
-    border: 1px solid #363b63;
-    border-radius: 24px;
+    /* border: 1px solid #363b63; */
+    /* border-radius: 24px; */
     overflow: hidden;
-    background: radial-gradient(ellipse, #292650, #121b30 75%);
-    box-shadow: 0 16px 60px #070b18;
+    /* background: radial-gradient(ellipse, #292650, #121b30 75%); */
+    /* box-shadow: 0 16px 60px #070b18; */
 }
 .art {
     display: block;
@@ -485,8 +485,8 @@ section[id] {
     transform-origin: 200px 150px;
     animation: art-spin 40s linear infinite;
 }
-.art.hero .art-electron {
-    filter: drop-shadow(0 0 6px currentColor);
+.art.hero .art-skill {
+    filter: drop-shadow(0 0 3px rgba(124, 108, 240, 0.45));
 }
 .art.hero .art-dot {
     transform-box: fill-box;
@@ -527,9 +527,6 @@ section[id] {
 @media (prefers-reduced-motion: reduce) {
     .art.hero * {
         animation: none !important;
-    }
-    .art.hero .art-electron {
-        display: none;
     }
 }
 

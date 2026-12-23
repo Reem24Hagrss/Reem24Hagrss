@@ -35,6 +35,7 @@
   ],
   "hero": {
     "status": "Open to opportunities",
+    "skillIcons": ["laravel", "react", "php", "vue", "python", "mysql", "django", "wordpress", "docker", "git"],
     "intro": "I build scalable web applications and business solutions — ERP, POS and e-commerce platforms, RESTful APIs, and AI/LLM and payment gateway integrations.",
     "primaryAction": {
       "label": "Explore projects",
