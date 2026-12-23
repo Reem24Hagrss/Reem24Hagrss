@@ -17,9 +17,6 @@ export default function Contact({ contact, profile }) {
           <a className="btn" href={profile.whatsapp} target="_blank" rel="noreferrer">
             <Icon name="chat" /> {contact.whatsappLabel}
           </a>
-          <a className="btn" href={`tel:${profile.mobile.replace(/\s/g, '')}`}>
-            <Icon name="phone" /> {profile.mobile}
-          </a>
         </div>
       </div>
     </section>
