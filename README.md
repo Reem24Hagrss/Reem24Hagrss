@@ -82,21 +82,3 @@ Open to full-stack and backend engineering opportunities, including internationa
 
 Graduation project (grade: Excellent): "Let's Go Work", a job search and recruitment platform built with Java EE, MySQL, Apache Tomcat and Bootstrap.
 
----
-
-## About this repository
-
-This is the source code for my portfolio website, built with React 19 and Vite 6. Pushes to `main` are deployed to GitHub Pages through GitHub Actions.
-
-To run it locally:
-
-```bash
-git clone https://github.com/Reem24Hagrss/react-portfolio.git
-cd react-portfolio
-npm install
-npm run dev
-```
-
-Use `npm run build` to create a production build and `npm run preview` to preview it.
-
-Most of the site's content is in [`src/data/portfolio.json`](src/data/portfolio.json), so it can be updated without changing the components.
