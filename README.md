@@ -11,7 +11,7 @@
 <h3 align="center">Connect with me</h3>
 
 <p align="center">
-  <a href="https://reem24hagrss.github.io/react-portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
+  <a href="https://reem24hagrss.github.io/Reem24Hagrss/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/reem-hagrss-3a495b172"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:reem24hagrss@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
