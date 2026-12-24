@@ -53,5 +53,5 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Reem24Hagrss&theme=dark" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=Reem24Hagrss&theme=dark&starting_year=2019" alt="GitHub contribution streak">
 </p>
